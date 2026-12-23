@@ -2,6 +2,8 @@
 
 > **GPT-5.6 Terra**（TryAllAPI 模型 ID：`gpt-5.6-terra`）GPT-5.6 Terra 主打算力与成本均衡，对应早期 GPT-5 迷你模型层级，兼容 -high/-xhigh/-low/-medium/-max/-ultra 全部后缀变体。价格接口标签为「对话、工具、识图」。本文记录如何通过聚合站 **[TryAllAPI](https://tryallapi.com/)**，从模型广场 / 价格页选型、读基价与分组倍率，到 `POST /v1/chat/completions` 的完整接入流程。价格与分组倍率取数 **2026-11-05（北京）**，**以页面实时为准**；示例仅为请求形态说明，未跑通真实长任务计费。
 
+> 📊 **实测汇总**：本文模型 `gpt-5.6-terra` 的实时价格、分组倍率与模型广场实操截图核验见 [tryallapi-hub 专页](https://xianyu110.github.io/tryallapi-hub/models/gpt-5.6-terra.html)；全部 278 个在架模型目录见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 **Keywords:** GPT-5.6 Terra · gpt-5.6-terra · TryAllAPI · OpenAI 兼容 · `/v1/chat/completions` · OpenAI
 
 ---
@@ -206,6 +208,7 @@ TryAllAPI 上是 **`gpt-5.6-terra`**。请求体 `"model"` 填该字符串。
 | --- | --- |
 | TryAllAPI 首页 | [https://tryallapi.com/](https://tryallapi.com/) |
 | 注册试用（aff） | [https://tryallapi.com/register?aff=5A6A](https://tryallapi.com/register?aff=5A6A) |
+| 实测汇总（本文模型） | [tryallapi-hub · gpt-5.6-terra](https://xianyu110.github.io/tryallapi-hub/models/gpt-5.6-terra.html) |
 | 价格页 | [tryallapi.com/pricing](https://tryallapi.com/pricing) |
 
 价格取数 2026-11-05（北京），以页面实时为准。
